@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Productos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Catálogo de Productos</h1>
+            <p>Sistema de inventario básico</p>
+        </header>
+
+        <div class="card principal">
+            <div class="search-section">
+                <input type="text" id="buscador" placeholder=" Buscar productos...">
+                <button id="btn-todos">Ver Todos</button>
+                <button id="btn-ofertas">Solo Ofertas</button>
+            </div>
+
+            <div class="kpis">
+                <div class="kpi">
+                    <span class="kpi-label">Total Productos:</span>
+                    <span class="kpi-value" id="total-productos">0</span>
+                </div>
+                <div class="kpi">
+                    <span class="kpi-label">Mostrando:</span>
+                    <span class="kpi-value" id="mostrando-productos">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="grid-productos" class="grid">
+            <!-- Los productos se renderizan dinámicamente aquí -->
+        </div>
+    </div>
+
+    <script src="js/var.js"></script>
+</body>
+</html>
